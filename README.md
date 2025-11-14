@@ -119,7 +119,7 @@ class FabrizioVasquez:
 
 ### Research Interests & Interest in learning
 
-> *"Building intelligent systems that scale and deliver real business value"*
+> *"Creating intelligent systems that drive process optimization and deliver real value."*
 
 - **Time Series** — Advanced models for stress detection and models for demand prediction
 - **Customer Intelligence** — Clustering & segmentation at scale
