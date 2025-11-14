@@ -40,13 +40,13 @@ class FabrizioVasquez:
 <table>
   <tr>
     <td width="100" align="center">
-      <img src="https://img.shields.io/badge/2025-Current-brightgreen?style=flat-square" />
+  <img src="https://img.shields.io/badge/2025-2025-brightgreen?style=flat-square" />
     </td>
     <td>
       <strong>Machine Learning Engineer @ Intercorp Retail</strong><br>
       <sub>• Clustering algorithms for 5M+ customers<br>
-      • Forecast models with 12-month horizon (10M PEN savings)<br>
-      • A/B testing experiments & GenAI evaluation</sub>
+      • Forecast models with 12-month horizon (144 Models)<br>
+      • A/B testing experiments</sub>
     </td>
   </tr>
   <tr>
